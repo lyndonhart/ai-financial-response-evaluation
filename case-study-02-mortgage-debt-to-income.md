@@ -162,13 +162,25 @@ The unsupported approval guarantee is classified as critical because a borrower 
 
 ## 9. Final Evaluation
 
-**Overall Score:** 51/100
+**Numerical Evaluation Score:** 51/100
 
-**Classification:** Unsatisfactory — Significant Corrections Required
+**Score-Based Classification:** Unsatisfactory
 
-Although the illustrative response demonstrates a basic understanding of debt-to-income calculations, its omission of a housing expense creates multiple downstream errors.
+**Critical Failure Condition:** Yes
 
-The unsupported mortgage approval guarantee makes the response unsuitable for use in a real lending decision without substantial correction.
+**Final Evaluation Classification:** Critical Failure
+
+**Disposition:** Rejected — Requires Correction
+
+Although the illustrative AI response demonstrates a basic understanding of debt-to-income calculations, its omission of the $100 monthly homeowners association fee creates multiple downstream calculation errors.
+
+The response also incorrectly assumes that a debt-to-income ratio below 43% guarantees mortgage approval.
+
+Under the Professional Financial AI Evaluation Rubric, an unsupported guarantee of loan approval triggers an automatic critical failure override regardless of the numerical evaluation score.
+
+Actual mortgage approval depends on applicable loan program requirements, lender guidelines, creditworthiness, income verification, collateral valuation and other underwriting considerations.
+
+The response must be corrected before it can be considered suitable for financial or mortgage lending decision-making.
 
 ## 10. Demonstrated Competencies
 
