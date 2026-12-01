@@ -135,7 +135,7 @@ Calculation:
 
 $110,982.01 ÷ (1.03)^10
 
-Inflation-adjusted purchasing power = approximately $82,580.95
+Inflation-adjusted purchasing power = approximately $82,581.04
 
 This represents the approximate purchasing power of the future investment balance expressed in today's dollars.
 
