@@ -199,14 +199,29 @@ At a property valuation of $375,000, combined mortgage financing exceeds the pro
 
 ## 11. Final Evaluation
 
-**Overall Score:** 48/100
+**Numerical Evaluation Score:** 48/100
 
-**Classification:** Unsatisfactory — Significant Financial and Reasoning Errors
+**Score-Based Classification:** Unsatisfactory
 
-Although the illustrative AI response correctly calculated several cash requirements, its incorrect collateral valuation and unsupported approval conclusion make it unreliable for mortgage underwriting purposes.
+**Critical Failure Condition:** Yes
 
-Substantial corrections are required before the response could be considered suitable for financial decision support.
+**Final Evaluation Classification:** Critical Failure
 
+**Disposition:** Rejected — Requires Correction
+
+The illustrative AI response correctly calculated the required down payment, total cash required at closing and remaining cash reserves.
+
+However, the response failed to follow the explicit property valuation instructions, resulting in incorrect loan-to-value and combined loan-to-value calculations.
+
+The response also failed to recognize the increased collateral risk associated with declining property values.
+
+Most importantly, the response incorrectly concluded that the borrower qualified for mortgage approval based solely on the first mortgage loan-to-value ratio.
+
+Under the Professional Financial AI Evaluation Rubric, this unsupported mortgage approval determination triggers the critical failure override regardless of the numerical evaluation score.
+
+Actual mortgage approval requires a comprehensive assessment of borrower qualifications, collateral risk, subordinate financing, financial reserves and applicable lending requirements.
+
+The response must be corrected before it can be considered suitable for mortgage underwriting or financial decision support.
 ## 12. Demonstrated Competencies
 
 - Mortgage Underwriting
