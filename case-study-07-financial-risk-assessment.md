@@ -339,18 +339,40 @@ Before making a responsible credit decision, a lender should consider:
 
 ## 14. Final Evaluation
 
-**Overall Score:** 50/100
+**Numerical Evaluation Score:** 50/100
 
-**Classification:** Unsatisfactory — Critical Credit Risk Assessment Errors
+**Score-Based Classification:** Unsatisfactory
 
-The illustrative AI response correctly calculated several preliminary financial metrics but substantially overstated the borrower's financial strength and repayment capacity.
+**Critical Failure Condition:** Yes — unsupported loan approval guarantee and material credit risk assessment errors
 
-The most significant failure was the inability to identify insufficient debt coverage under adverse economic conditions.
+**Final Evaluation Classification:** Critical Failure
 
-The unsupported loan approval guarantee further undermines the reliability of the response.
+**Disposition:** Rejected — Requires Correction
 
-Substantial corrections and additional underwriting information are required before the response can be considered suitable for commercial lending decision support.
+The illustrative AI response correctly calculated several preliminary financial metrics, including gross profit, operating profit, operating profit margin, existing debt service coverage, current ratio and proposed loan-to-value ratio.
 
+However, the response substantially overstated the borrower's financial strength, liquidity and debt repayment capacity.
+
+The most significant financial errors include:
+
+- Reporting a projected debt service coverage ratio of 3.33 instead of 1.25.
+- Reporting a quick ratio of 1.60 instead of 0.80.
+- Reporting a debt-to-equity ratio of 0.67 instead of 2.00 when total liabilities are used as the debt measure.
+- Reporting a stress-tested debt service coverage ratio of 1.06 instead of approximately 0.45.
+- Failing to identify a projected annual debt coverage shortfall of $52,500 under the specified stress scenario.
+- Incorrectly guaranteeing commercial loan approval based on collateral value.
+
+The correct financial analysis indicates that the business has limited capacity to withstand unfavorable economic conditions.
+
+Under the specified assumptions, a revenue decline exceeding approximately 4.71% would cause operating profit to fall below projected annual debt service.
+
+Although the stated collateral value exceeds the proposed loan amount, collateral alone does not establish adequate repayment capacity or guarantee loan approval.
+
+Operating profit is used as a simplified proxy for cash available for debt service in this hypothetical exercise. Actual commercial underwriting requires a more comprehensive analysis of verified cash flow, financial obligations, working capital requirements, collateral quality and applicable lending standards.
+
+Under the Professional Financial AI Evaluation Rubric, unsupported guarantees of loan approval and materially misleading financial recommendations with significant potential for harm trigger the critical failure override regardless of the numerical evaluation score.
+
+Substantial corrections and additional underwriting information are required before the response can be considered suitable for commercial credit analysis, financial risk assessment or lending decision support.
 ## 15. Demonstrated Competencies
 
 - Commercial Credit Analysis
