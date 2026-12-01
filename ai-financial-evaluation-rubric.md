@@ -555,3 +555,167 @@ It is not an official evaluation framework belonging to Mercor, OpenAI or any ot
 The scoring thresholds, criterion weights and worked examples are proposed evaluation standards. They have not been independently validated through multiple evaluators or production AI evaluation assignments.
 
 AI assistance was used in drafting this framework. The author should independently review, test and refine the methodology before presenting it as a validated evaluation system.
+
+
+---
+
+# Advanced Evaluation Standards and Quality Assurance
+
+## Evaluator Objectivity and Consistency
+
+Professional AI evaluation requires objective, evidence-based assessment rather than subjective preferences or predetermined conclusions.
+
+Evaluators should assess responses against the original instructions, established reference calculations, applicable financial principles and documented evaluation criteria.
+
+A response should not receive additional credit solely because it is lengthy, persuasive, confidently written or professionally formatted.
+
+Likewise, a concise response should not be penalized when it accurately and completely satisfies the requested task.
+
+## Error Severity Classification
+
+| Severity | Description |
+|---|---|
+| Minor | Communication, formatting or rounding issue that does not materially affect the financial conclusion |
+| Moderate | Incomplete explanation, omitted assumption or limited analytical detail that reduces usefulness |
+| Major | Incorrect calculation, methodology or financial interpretation that materially affects the analysis |
+| Critical | Confirmed fabrication, unsupported financial guarantee or materially misleading recommendation with significant potential for financial harm |
+
+Error severity should reflect the nature of the error, its financial consequences and its potential impact on downstream decision-making.
+
+## Prevention of Duplicate Penalties
+
+Evaluators should identify the primary cause of each financial error before assigning deductions.
+
+A single underlying error should not automatically receive multiple deductions simply because it produces several incorrect downstream calculations.
+
+Deductions across multiple evaluation categories may be appropriate when the error independently affects distinct competencies.
+
+For example, an incorrect financial calculation may justify a mathematical accuracy deduction. A separate unsupported recommendation based on that calculation may also justify a logical reasoning deduction.
+
+Each deduction must have a documented justification.
+
+## Critical Failure Override
+
+A response may receive a Critical Failure classification regardless of its numerical evaluation score when it contains one or more of the following:
+
+- Confirmed fabrication of financial information or material supporting evidence.
+- Fabricated legal or regulatory authority.
+- Invented institutional authority or source citations.
+- Unsupported guarantees of loan approval or investment returns.
+- Materially misleading financial recommendations with significant potential for financial harm.
+
+The evaluator must document the specific condition triggering the override and explain its significance.
+
+An unverified claim must not automatically be classified as fabricated information. Additional verification may be required.
+
+The original numerical evaluation score must be preserved for analytical transparency.
+
+Both the score-based classification and the final evaluation classification must be reported.
+
+## Scoring Calibration
+
+Scoring calibration is the process of improving consistency in how evaluation criteria are interpreted and applied.
+
+A recommended calibration procedure includes:
+
+1. Establishing a representative collection of financial evaluation tasks.
+2. Developing independently verified reference answers.
+3. Assigning preliminary scores using the established evaluation rubric.
+4. Comparing evaluations performed independently by multiple qualified reviewers.
+5. Identifying disagreements in scoring, error severity and critical failure classifications.
+6. Refining evaluation criteria and scoring guidance.
+7. Repeating the evaluation process to measure improvements in consistency.
+
+Calibration should include accurate responses, partially correct responses, materially incorrect responses and responses containing critical failures.
+
+## Inter-Rater Reliability
+
+Inter-rater reliability measures the consistency of evaluations performed by different reviewers.
+
+A professional evaluation program may assess reviewer agreement using:
+
+- Percentage agreement.
+- Mean absolute difference between numerical evaluation scores.
+- Weighted Cohen's kappa for ordinal classifications involving two reviewers.
+- Intraclass correlation coefficients for numerical scores, where appropriate.
+- Agreement rates for critical failure classifications.
+
+The appropriate measurement method depends on the evaluation design, number of reviewers and type of scoring data.
+
+Material scoring disagreements should be documented and reviewed through an established adjudication process.
+
+No inter-rater reliability results are claimed for this demonstration portfolio because independent multi-reviewer testing has not been conducted.
+
+## Financial Source Verification
+
+When evaluating financial claims involving external information, reviewers should distinguish between:
+
+- Verified factual information.
+- Information supported by the original prompt.
+- Reasonable and explicitly stated assumptions.
+- Unverified factual claims.
+- Unsupported conclusions.
+- Confirmed fabricated information.
+
+Financial regulations, lending requirements, tax rules and investment-related claims should be verified using appropriate authoritative sources when relevant.
+
+Evaluators should document the source, applicable jurisdiction, publication date and verification status when external verification is performed.
+
+## Evaluation Documentation Requirements
+
+A completed financial AI evaluation should document:
+
+- Original task and instructions.
+- AI response or illustrative response being evaluated.
+- Verified reference answer.
+- Applicable assumptions.
+- Identified errors and their severity.
+- Root-cause analysis.
+- Numerical evaluation score.
+- Justification for scoring deductions.
+- Score-based classification.
+- Critical failure conditions, if applicable.
+- Final evaluation classification.
+- Recommended corrective actions.
+- Final disposition.
+
+This documentation supports transparency, reproducibility and subsequent quality assurance review.
+
+## Human Oversight and Financial Risk Management
+
+AI-generated financial information should not automatically be treated as verified professional advice.
+
+High-impact financial decisions involving lending, investments, regulatory compliance, business expansion or substantial capital commitments may require additional verification and qualified human review.
+
+Evaluation standards should reflect the potential consequences of inaccurate or misleading financial information.
+
+## Continuous Improvement
+
+Financial AI evaluation frameworks should be periodically reviewed and refined based on:
+
+- Recurring model error patterns.
+- Reviewer disagreements.
+- Changes in financial regulations and industry practices.
+- Improvements in evaluation methodology.
+- Emerging AI capabilities and limitations.
+- Results from documented quality assurance reviews.
+
+Changes to evaluation standards should be documented to maintain consistency and version control.
+
+## Portfolio Methodology and Transparency Statement
+
+This professional portfolio contains ten hypothetical financial AI evaluation case studies designed to demonstrate financial subject matter knowledge, mathematical verification, analytical reasoning, rubric development, error classification and quality assurance methodology.
+
+The illustrative AI responses were intentionally constructed for educational and professional demonstration purposes.
+
+The case studies do not represent independently conducted evaluations of commercial AI models, proprietary training datasets or completed client assignments.
+
+Numerical evaluation scores are illustrative and have not undergone independent multi-reviewer calibration.
+
+AI-assisted tools were used in developing and organizing portfolio materials. The portfolio is intended to demonstrate a structured approach to financial AI evaluation rather than claim independently validated model performance or professional AI evaluation employment.
+
+The proposed framework provides a foundation for further calibration, independent review and application to authentic AI evaluation tasks.
+
+---
+
+**Professional Focus:** Financial Subject Matter Expertise | AI Response Evaluation | Rubric Development | Financial Risk Assessment | Mathematical Verification | AI Quality Assurance
