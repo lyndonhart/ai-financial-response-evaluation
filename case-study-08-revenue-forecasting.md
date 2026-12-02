@@ -452,6 +452,5 @@ The response must be corrected before it can be considered suitable for financia
 
 This independent demonstration project uses hypothetical retail business information and an intentionally flawed illustrative AI response. It does not represent actual company financial statements or previous paid AI evaluation assignments.
 
-AI assistance was used in drafting this case study. The author should independently review the calculations, financial reasoning and scoring before publication.
 
 Financial forecasts are conditional estimates based on specified assumptions and do not guarantee future business performance.
