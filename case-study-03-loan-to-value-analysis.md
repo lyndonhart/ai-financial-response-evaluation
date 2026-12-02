@@ -242,4 +242,4 @@ The response must be corrected before it can be considered suitable for mortgage
 
 This independent demonstration project uses hypothetical mortgage information and an intentionally flawed illustrative AI response. It does not represent an actual mortgage application or previous paid AI evaluation assignment.
 
-AI assistance was used in drafting this case study. The author should independently verify the calculations and scoring before publication. Actual lending requirements vary by loan program and lender.
+
