@@ -397,4 +397,3 @@ This independent demonstration project uses hypothetical business financial info
 
 Operating profit is used as a simplified proxy for cash available for debt service. Actual underwriting may require adjustments for taxes, capital expenditures, working capital and other cash flow considerations.
 
-AI assistance was used in drafting this case study. The author should independently review the calculations, financial reasoning and scoring before publication. Actual commercial lending requirements vary by lender and loan program.
