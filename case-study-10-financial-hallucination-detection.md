@@ -423,6 +423,5 @@ The purported legislation, institutional authority, research publication and app
 
 This project does not represent a previous paid AI evaluation assignment or actual commercial loan application.
 
-AI assistance was used in drafting this case study. The author should independently verify the financial calculations, evaluation methodology and scoring before publication.
 
 The material is intended for educational and professional portfolio demonstration purposes.
