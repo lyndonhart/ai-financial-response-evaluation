@@ -333,4 +333,3 @@ The response must be corrected before being considered suitable for investment a
 
 This independent demonstration project uses hypothetical investment information and an intentionally flawed illustrative AI response. It does not represent an actual investment recommendation or previous paid AI evaluation assignment.
 
-AI assistance was used in drafting this case study. The author should independently review the calculations, financial reasoning and scoring before publication. This material is intended for educational and AI evaluation purposes.
